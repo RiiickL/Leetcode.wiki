@@ -13,7 +13,7 @@ No.|Name|Code
 119|Pascal's Triangle II
 169|Majority Element
 229|Majority Element II
-274|H-Index
+274|H-Index|[python][274-python]
 275|H-Index II
 243|Shortest Word Distance
 
@@ -25,6 +25,7 @@ No.|Name|Code
 [189-python]: https://github.com/RiiickL/Leetcode/blob/master/MyCodes/ALG_189.py
 [41-python]: https://github.com/RiiickL/Leetcode/blob/master/MyCodes/ALG_41.py
 [299-python]: https://github.com/RiiickL/Leetcode/blob/master/MyCodes/ALG_299.py
+[274-python]: https://github.com/RiiickL/Leetcode/blob/master/MyCodes/ALG_274.py
 
 # String
 No.|Name|Code
